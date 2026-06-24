@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /var/*
+Disallow: /client/*
+
+
+Sitemap: https://www.ejetselection.com/sitemap.xml

@@ -1,0 +1,10 @@
+:root {
+    --primary-color:  #8d63e6;
+    --primary-hover-color: #6b46e6;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --error-color: #ef4444;
+    --info-color: #3b82f6;
+    --brand-main-color: #8d63e6;
+    --font-text-color: #333333;
+}
